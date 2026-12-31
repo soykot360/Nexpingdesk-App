@@ -1,0 +1,165 @@
+@import "tailwindcss";
+
+/* Bundled (OFL, see fonts/OFL.txt): the app looks the same on every system and loads nothing. */
+@font-face {
+  font-family: "Instrument Sans";
+  font-weight: 400 700;
+  font-display: block;
+  src: url("./fonts/instrument-sans.woff2") format("woff2");
+}
+
+/* Light by default, dark from the OS or the user's choice. The mat is the desk the screens stand
+   on. Yellow (--seam) means one thing only: the cursor and the edges it crosses. */
+:root {
+  --seam: #ffd23f;
+  --on-mat: #eef6f4;
+  accent-color: var(--accent);
+  --bg: #f3f6f5;
+  --panel: #ffffff;
+  --panel-2: #e6ecea;
+  --border: #d0dad7;
+  --control: #7d908b;
+  --text: #10211f;
+  --muted: #50625e;
+  --accent: #0b6a62;
+  --on-accent: #ffffff;
+  --accent-soft: #d8eae6;
+  --ok: #16692f;
+  --warn: #8f5400;
+  --bad: #b3261e;
+  --mat: #123c3b;
+  --mat-text: #cfe3df;
+  --screen: #f7faf9;
+  --screen-off: #1c4d4b;
+  --bezel: #082221;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f1716;
+    --panel: #16211f;
+    --panel-2: #20302d;
+    --border: #2c3e3a;
+    --control: #6d827d;
+    --text: #e6efec;
+    --muted: #9db0ab;
+    --accent: #5cc7b8;
+    --on-accent: #06211d;
+    --accent-soft: #1a3b37;
+    --ok: #5bc77e;
+    --warn: #e7a94b;
+    --bad: #f2857b;
+    --mat: #0a2726;
+    --mat-text: #b9d2cd;
+    --screen: #dce8e5;
+    --screen-off: #153a38;
+    --bezel: #041413;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0f1716;
+  --panel: #16211f;
+  --panel-2: #20302d;
+  --border: #2c3e3a;
+  --control: #6d827d;
+  --text: #e6efec;
+  --muted: #9db0ab;
+  --accent: #5cc7b8;
+  --on-accent: #06211d;
+  --accent-soft: #1a3b37;
+  --ok: #5bc77e;
+  --warn: #e7a94b;
+  --bad: #f2857b;
+  --mat: #0a2726;
+  --mat-text: #b9d2cd;
+  --screen: #dce8e5;
+  --screen-off: #153a38;
+  --bezel: #041413;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-panel: var(--panel);
+  --color-panel-2: var(--panel-2);
+  --color-line: var(--border);
+  --color-fg: var(--text);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-on-accent: var(--on-accent);
+  --color-control: var(--control);
+  --color-accent-soft: var(--accent-soft);
+  --color-ok: var(--ok);
+  --color-warn: var(--warn);
+  --color-bad: var(--bad);
+  --color-mat: var(--mat);
+  --color-mat-text: var(--mat-text);
+  --color-on-mat: var(--on-mat);
+  --color-seam: var(--seam);
+  --color-screen: var(--screen);
+  --color-screen-off: var(--screen-off);
+  --color-bezel: var(--bezel);
+  --font-sans: "Instrument Sans", -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+  user-select: none;
+  cursor: default;
+}
+input,
+textarea,
+select {
+  user-select: text;
+}
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.focus-on-mat:focus-visible {
+  outline-color: var(--on-mat);
+}
+::selection {
+  background: var(--accent-soft);
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+/* Motion (disabled by prefers-reduced-motion above). */
+@keyframes toast-in {
+  from { opacity: 0; transform: translateY(8px) scale(0.98); }
+  to { opacity: 1; transform: none; }
+}
+.toast-in { animation: toast-in 180ms ease-out; }
+/* A search for the other computer: the seam blinks until it is found. */
+@keyframes seam-search {
+  50% { opacity: 0.25; }
+}
+.seam-search { animation: seam-search 1.4s ease-in-out infinite; }
+
+/* Screens on the mat. */
+.tile { outline: none; }
+.tile .frame { fill: transparent; stroke: transparent; stroke-width: 22; }
+.tile:hover .frame { stroke: color-mix(in srgb, var(--on-mat) 30%, transparent); }
+.tile[aria-pressed="true"] .frame { stroke: color-mix(in srgb, var(--on-mat) 75%, transparent); }
+.tile:focus-visible .frame { stroke: var(--on-mat); stroke-width: 34; }
+dialog[open] { animation: toast-in 160ms ease-out; }
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 10px; border: 3px solid var(--bg); }
+::-webkit-scrollbar-track { background: transparent; }

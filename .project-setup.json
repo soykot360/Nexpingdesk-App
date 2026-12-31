@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "kit": "3.18.1",
+  "profile": "desktop",
+  "branch": "main",
+  "repo": "soykot360/Nexpingdesk-App",
+  "visibility": "public",
+  "scripts": "scripts",
+  "ci": "yes",
+  "ci_mode": "dind",
+  "features": {
+    "supply_chain": "no"
+  },
+  "skip": [],
+  "files": {
+    ".githooks/pre-push": {
+      "from": "githooks/pre-push",
+      "base": "8bea02597aaa4b9e7929acb82404e94783634aa9",
+      "sha": "8bea02597aaa4b9e7929acb82404e94783634aa9"
+    },
+    ".github/actionlint.yaml": {
+      "from": "github/actionlint.yaml",
+      "base": "592e7e72f9b9a3bd38028a35e063dea71f76f160",
+      "sha": "592e7e72f9b9a3bd38028a35e063dea71f76f160"
+    },
+    ".github/rulesets/main.json": {
+      "from": "github/rulesets/main.json",
+      "base": "4617954c825cd36c67b8d87bcf82935ad3c7b175",
+      "sha": "4617954c825cd36c67b8d87bcf82935ad3c7b175"
+    },
+    ".github/rulesets/release-tags.json": {
+      "from": "public/rulesets/release-tags.json",
+      "base": "425c9457e4b2c4a7d594ddfabe734b7913a6506b",
+      "sha": "425c9457e4b2c4a7d594ddfabe734b7913a6506b"
+    },
+    ".github/scripts/ghdl.sh": {
+      "from": "github/scripts/ghdl.sh",
+      "base": "9dfdd1b3baece4a1ed8e6c0860be3b24ad6a715e",
+      "sha": "9dfdd1b3baece4a1ed8e6c0860be3b24ad6a715e"
+    },
+    ".github/workflows/privacy.yml": {
+      "from": "github/workflows/privacy.yml",
+      "base": "05411882b43e3c6edac892fef9af40ea9dd8c893",
+      "sha": "341009358da84b952c67f3607a67b6243ae19b01"
+    },
+    "SUPPORT.md": {
+      "from": "public/SUPPORT.md",
+      "base": "7facbc42902603934a04ce67c20910f60b9ad3f0",
+      "sha": "2301585ab35e4f3af4557c624a9cddaa759380c1"
+    },
+    "scripts/ci-dind.sh": {
+      "from": "scripts/ci-dind.sh",
+      "base": "61e1dd45f4d6c4474ea8487393bb28fdd9da8e8e",
+      "sha": "61e1dd45f4d6c4474ea8487393bb28fdd9da8e8e"
+    },
+    "scripts/ci-plan.py": {
+      "from": "scripts/ci-plan.py",
+      "base": "e488b11b502ccd648ff35c00e262ec74b68f190d",
+      "sha": "e488b11b502ccd648ff35c00e262ec74b68f190d"
+    },
+    "scripts/contracts.py": {
+      "from": "scripts/contracts.py",
+      "base": "98b6eb65bd57a3c0049f1e988385317ddf6fb69d",
+      "sha": "98b6eb65bd57a3c0049f1e988385317ddf6fb69d"
+    },
+    "scripts/get-tool.sh": {
+      "from": "scripts/get-tool.sh",
+      "base": "8b70da9655266cbf9a3c7205af38b33ab63896b5",
+      "sha": "8b70da9655266cbf9a3c7205af38b33ab63896b5"
+    },
+    "scripts/licenses.py": {
+      "from": "scripts/licenses.py",
+      "base": "6e3d87a66e1cb13de5e2524cc50d125474cc80a5",
+      "sha": "6e3d87a66e1cb13de5e2524cc50d125474cc80a5"
+    },
+    "scripts/lifecycle.json": {
+      "from": "scripts/lifecycle.json",
+      "base": "4567a26e25a616d11b7258eb15057d629b0b7e61",
+      "sha": "4567a26e25a616d11b7258eb15057d629b0b7e61"
+    },
+    "scripts/lifecycle.py": {
+      "from": "scripts/lifecycle.py",
+      "base": "a6cc8e2244bc3ee8b10740c34da4720fdd7faf89",
+      "sha": "a6cc8e2244bc3ee8b10740c34da4720fdd7faf89"
+    },
+    "scripts/privacy-check.sh": {
+      "from": "scripts/privacy-check.sh",
+      "base": "b8066944c764d3429826ec1a7184840cc0237a49",
+      "sha": "b8066944c764d3429826ec1a7184840cc0237a49"
+    },
+    "scripts/project-checks.py": {
+      "from": "scripts/project-checks.py",
+      "base": "7388c17bd0a051e535f02cef37e2db0ce671ee8f",
+      "sha": "7388c17bd0a051e535f02cef37e2db0ce671ee8f"
+    },
+    "scripts/quality.py": {
+      "from": "scripts/quality.py",
+      "base": "1e8ede6ac55c2f0186e0669210c50a0c0834695d",
+      "sha": "1e8ede6ac55c2f0186e0669210c50a0c0834695d"
+    },
+    "scripts/release-check.py": {
+      "from": "scripts/release-check.py",
+      "base": "6b83eecaef0ce527a2e117bc9ab55bb827630ca3",
+      "sha": "6b83eecaef0ce527a2e117bc9ab55bb827630ca3"
+    },
+    "scripts/security-exceptions.py": {
+      "from": "scripts/security-exceptions.py",
+      "base": "0186991546b27124df73815d9190297ffffa5df2",
+      "sha": "0186991546b27124df73815d9190297ffffa5df2"
+    },
+    "scripts/tool-versions.env": {
+      "from": "scripts/tool-versions.env",
+      "base": "025550471c8d1dfa68ab074a049175fec849da92",
+      "sha": "025550471c8d1dfa68ab074a049175fec849da92"
+    }
+  },
+  "blocks": {
+    ".dockerignore": "68cda1b0bd1ae736a84df67128bd932582241ed8",
+    ".gitignore": "f8b266ae439e79217bcbf40f8394f41d58401da4",
+    "docker/.dockerignore": "68cda1b0bd1ae736a84df67128bd932582241ed8",
+    "docker/lab/.dockerignore": "68cda1b0bd1ae736a84df67128bd932582241ed8"
+  }
+}
