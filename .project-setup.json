@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "kit": "3.18.1",
+  "kit": "3.19.0",
   "profile": "desktop",
   "branch": "main",
   "repo": "soykot360/Nexpingdesk-App",
@@ -40,8 +40,8 @@
     },
     ".github/workflows/privacy.yml": {
       "from": "github/workflows/privacy.yml",
-      "base": "05411882b43e3c6edac892fef9af40ea9dd8c893",
-      "sha": "341009358da84b952c67f3607a67b6243ae19b01"
+      "base": "55254d157751064b7abc1a3ba1f0c87965818c71",
+      "sha": "03d449073956eb1fea4af67c9475e8f390df7407"
     },
     "SUPPORT.md": {
       "from": "public/SUPPORT.md",
@@ -85,8 +85,8 @@
     },
     "scripts/privacy-check.sh": {
       "from": "scripts/privacy-check.sh",
-      "base": "b8066944c764d3429826ec1a7184840cc0237a49",
-      "sha": "b8066944c764d3429826ec1a7184840cc0237a49"
+      "base": "9d6213fe5cbdd1dfa3925f9bf0f858e8c6812388",
+      "sha": "9d6213fe5cbdd1dfa3925f9bf0f858e8c6812388"
     },
     "scripts/project-checks.py": {
       "from": "scripts/project-checks.py",
