@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "kit": "3.19.1",
+  "kit": "3.19.5",
   "profile": "desktop",
   "branch": "main",
   "repo": "soykot360/Nexpingdesk-App",
@@ -40,7 +40,7 @@
     },
     ".github/workflows/privacy.yml": {
       "from": "github/workflows/privacy.yml",
-      "base": "55254d157751064b7abc1a3ba1f0c87965818c71",
+      "base": "a5f6cb87efa9af9d8647923cc84d96f34bb40ec5",
       "sha": "03d449073956eb1fea4af67c9475e8f390df7407"
     },
     "SUPPORT.md": {
@@ -50,8 +50,8 @@
     },
     "scripts/ci-dind.sh": {
       "from": "scripts/ci-dind.sh",
-      "base": "61e1dd45f4d6c4474ea8487393bb28fdd9da8e8e",
-      "sha": "61e1dd45f4d6c4474ea8487393bb28fdd9da8e8e"
+      "base": "11a5dc49393e73c82511692ac2a21239b2605186",
+      "sha": "11a5dc49393e73c82511692ac2a21239b2605186"
     },
     "scripts/ci-plan.py": {
       "from": "scripts/ci-plan.py",
@@ -90,8 +90,8 @@
     },
     "scripts/project-checks.py": {
       "from": "scripts/project-checks.py",
-      "base": "7388c17bd0a051e535f02cef37e2db0ce671ee8f",
-      "sha": "7388c17bd0a051e535f02cef37e2db0ce671ee8f"
+      "base": "cd5548debb27926d5d6dd4b58b5b95a22d7f2199",
+      "sha": "cd5548debb27926d5d6dd4b58b5b95a22d7f2199"
     },
     "scripts/quality.py": {
       "from": "scripts/quality.py",
@@ -110,8 +110,8 @@
     },
     "scripts/tool-versions.env": {
       "from": "scripts/tool-versions.env",
-      "base": "025550471c8d1dfa68ab074a049175fec849da92",
-      "sha": "025550471c8d1dfa68ab074a049175fec849da92"
+      "base": "66ff7b33203c1de2135bfce3e9e5f7f4d1043e47",
+      "sha": "66ff7b33203c1de2135bfce3e9e5f7f4d1043e47"
     }
   },
   "blocks": {
