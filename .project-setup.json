@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "kit": "3.19.5",
+  "kit": "3.20.0",
   "profile": "desktop",
   "branch": "main",
   "repo": "soykot360/Nexpingdesk-App",
@@ -50,13 +50,13 @@
     },
     "scripts/ci-dind.sh": {
       "from": "scripts/ci-dind.sh",
-      "base": "11a5dc49393e73c82511692ac2a21239b2605186",
-      "sha": "11a5dc49393e73c82511692ac2a21239b2605186"
+      "base": "c676af44218d6fa3e515c8d77233d15b381fb080",
+      "sha": "c676af44218d6fa3e515c8d77233d15b381fb080"
     },
     "scripts/ci-plan.py": {
       "from": "scripts/ci-plan.py",
-      "base": "e488b11b502ccd648ff35c00e262ec74b68f190d",
-      "sha": "e488b11b502ccd648ff35c00e262ec74b68f190d"
+      "base": "c587dd52b650ad3a12d175a27068c298e7bdf387",
+      "sha": "c587dd52b650ad3a12d175a27068c298e7bdf387"
     },
     "scripts/contracts.py": {
       "from": "scripts/contracts.py",
